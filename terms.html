@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>利用規約｜ツモドン！</title><meta name="description" content="利用規約">
+<meta property="og:title" content="利用規約｜ツモドン！"><meta property="og:description" content="利用規約"><meta name="theme-color" content="#bd2119">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@900&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><b><a href="index.html">ツモドン！</a></b><nav><a href="index.html#game">ゲーム</a><a href="index.html#support">サポート</a></nav><select id="lang" aria-label="Language"><option value="terms.html" selected>日本語</option><option value="en/terms.html">English</option><option value="ko/terms.html">한국어</option><option value="zh/terms.html">繁體中文</option><option value="pt/terms.html">Português</option></select></div></header>
+<main class="doc"><div class="wrap"><h1>利用規約</h1><p>制定日：2026-12-30</p><h2>この規約について</h2><p>この規約は、「ツモドン！」（以下、本ゲーム）を使うすべての方に適用されます。本ゲームを使った時点で、この規約に同意したものとします。</p><h2>購入について</h2><p>着せ替え、セット、広告なしは買い切り、何切るアシストは月額（自動更新）です。金額と内容は、購入前の確認画面に表示します。支払い、解約、返金は、App Storeの決まりに従います。未成年の方は、保護者の同意を得てから購入してください。</p><h2>何切るアシスト</h2><p>期間が終わる24時間前までに解約しないと、同じ金額で自動更新されます。解約は、端末の「サブスクリプション」の設定からできます。表示するおすすめは計算による目安で、勝利を約束するものではありません。</p><h2>コイン</h2><p>コインはゲームの中だけで使えます。現金やほかのサービスには換えられません。コインそのものの販売はしていません。</p><h2>してはいけないこと</h2><p>データの書き換えや不正な道具の使用、ほかの人を傷つける名前や個人情報を含む名前の使用、運営やほかの人のじゃまをする行為は禁止です。見つけた場合、順位表からの削除や利用の停止をすることがあります。</p><h2>変更と終了</h2><p>内容の追加や変更、終了をすることがあります。大きな変更や終了のときは、できるだけ前もってゲームの中でお知らせします。</p><h2>責任の範囲</h2><p>通信の状態や端末の不具合などで、対戦が途切れたり記録が失われたりすることがあります。運営に故意や重い過失がある場合を除き、これによる損害の責任は負いません。法律で認められた利用者の権利を制限するものではありません。</p><h2>運営とお問い合わせ</h2><p>ツモドン！運営<br><a href="mailto:thumodon@gmail.com">thumodon@gmail.com</a></p></div></main>
+<footer><div class="wrap"><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="mailto:thumodon@gmail.com">お問い合わせ</a><span>© 2026 ツモドン！運営</span></div></footer>
+<script src="assets/config.js"></script>
+<script>
+document.getElementById('lang').addEventListener('change', (e) => { location.href = e.target.value; });
+if (window.APP_STORE_URL) document.querySelectorAll('.store').forEach((el) => { el.href = window.APP_STORE_URL; el.textContent = el.dataset.get; });
+</script>
+</body>
+</html>
